@@ -1,23 +1,12 @@
 import logo from './logo.svg';
 import './App.css';
+import { Part } from './components/Part';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Part img="character/accessories/earrings/1.png" action={ (e) => console.log("hello")
+      } />
     </div>
   );
 }
